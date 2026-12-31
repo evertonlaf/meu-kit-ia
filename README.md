@@ -124,7 +124,7 @@ _Cole o print do plano e conte o que você ajustou antes de a IA começar._
 ### O Resultado
 
 _Cole o print do resultado e conte como você conferiu antes de usar._
-# depois q inclui os txt
+### depois q inclui os txt
 1. Resumo executivo
 
 Fontes analisadas (somente leitura): proposto.txt e concluido.txt.
