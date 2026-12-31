@@ -124,7 +124,7 @@ _Cole o print do plano e conte o que você ajustou antes de a IA começar._
 ### O Resultado
 
 _Cole o print do resultado e conte como você conferiu antes de usar._
-depois q inclui os txt
+# depois q inclui os txt
 1. Resumo executivo
 
 Fontes analisadas (somente leitura): proposto.txt e concluido.txt.
@@ -134,6 +134,7 @@ Concluídos: 1 ticket (2026266 — Integração do BA2Edu com o RM-Totvs)
 Pendentes: 6 tickets (2026265, 202653, 20265, 20266, 2026152 e 2026267)
 Bloqueios / pendências com base em obs: Não informado — a coluna obs não existe em nenhum dos dois arquivos, então não há registro de motivo da pendência ou recurso necessário.
 <img width="858" height="783" alt="image" src="https://github.com/user-attachments/assets/e4e38851-7e81-403e-bc0b-42d83ca4d446" />
+
 3. Pontos para minha aprovação
 Divergência no nome das colunas: o responsável veio na coluna case (assumi case = Everton como o filtro pedido; todos os registros dos dois arquivos têm Everton). Além disso, não há coluna obs — a previsão veio de datprevfim, e motivo/recurso ficaram como "Não informado".
 Possíveis duplicidades de escopo (IDs diferentes, mesma descrição):
