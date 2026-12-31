@@ -61,11 +61,19 @@ _Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Quero delegar à IA uma tarefa real da minha semana: me preparar para as reuniões de segunda feira
+Me ajude a escrever a delegação com objetivo, contexto, recursos, limites e critério de sucesso.
+Faça perguntas sobre o que estiver faltando antes de sugerir qualquer texto.
+Depois, aponte quais ações deveriam esperar a minha aprovação.
+Importante: não quero uma resposta pronta para copiar, quero entender o processo e montar a minha
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Objetivo - uma reuniãode alinhamento tecnico, preciso saber o que fiz na semana anterior e o que ficou pendente das minhas atividades 
+Contexto - sou dev e acompanho as reuniões, e preciso revisar uma hora antes da reunião q acorre as 10h
+Recursos - vou enviar dois documentos txt com as atividades propostas e outro com as atividades concluidas
+Limites -  não alterar nenhum dos documentos d as atividades propostas e outro com as atividades concluidas
+Formato  - resumo e planilha em no maximo duas paginas
 ```
 
 ### Minha Delegação
